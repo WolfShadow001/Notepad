@@ -1,2 +1,2 @@
 # Notepad
-A simple notepad which
+A simple notepad which saves all content to `localStorage`
