@@ -11,4 +11,13 @@ body {
     background-color: transparent;
     border: none;
     outline: none;
+    margin-top: 5px;
+}
+
+#clearBtn {
+    margin-bottom: 10px;
+}
+
+.dropdowns {
+    background-color: rgb(0, 0, 255)
 }

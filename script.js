@@ -16,3 +16,16 @@ clearBtn.addEventListener("click",function() {
         localStorage.removeItem("note")
     }
 })
+
+//text color dropdown
+document.getElementById("colorDrp").addEventListener("change",function() {
+    note.style.color = colorDrp.value
+})
+
+document.getElementById("textSizeDrp").addEventListener("change",function() {
+    note.style.fontSize = document.getElementById("textSizeDrp").value
+})
+
+document.getElementById("fontDrp").addEventListener("change",function() {
+    note.style.fontFamily = document.getElementById("fontDrp").value
+})
